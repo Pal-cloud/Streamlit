@@ -130,10 +130,6 @@ El archivo CSV contiene las siguientes columnas:
 4. Empuja a la rama (`git push origin feature/CaracteristicaIncreible`)
 5. Abre un Pull Request
 
-## 📝 Licencia
-
-Este proyecto es de código abierto y está disponible bajo la [Licencia MIT](LICENSE).
-
 ## 🙋‍♂️ Soporte
 
 Si tienes alguna pregunta o necesitas ayuda para empezar, siéntete libre de abrir un issue o contactar al mantenedor del proyecto.
